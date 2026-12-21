@@ -54,7 +54,7 @@
     "publint": "^0.3.24"
   },
   "devDependencies": {
-    "@sxzz/eslint-config": "^8.6.0",
+    "@sxzz/eslint-config": "^9.0.0",
     "@sxzz/prettier-config": "^2.3.2",
     "@types/node": "^26.1.2",
     "@typescript/native-preview": "npm:typescript@^7.0.2",
